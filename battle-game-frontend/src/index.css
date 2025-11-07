@@ -1,0 +1,12 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+@layer base {
+  body {
+    font-family: "Pixelify Sans", "Montserrat", sans-serif;
+  }
+  /* Styling struggles with password manager */
+  input[data-com-onepassword-filled] {
+    background-clip: text;
+  }
+}
